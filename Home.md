@@ -33,9 +33,9 @@ Once the user registers they should be taken to a dashboard page `'/users/:id'`,
   - A button to Discover Movies*
   - A section that lists viewing parties**
 
-*more instructions on this in the Dashboard:Discover Movies issue.
+*_more instructions on this in the Dashboard:Discover Movies issue._
 
-**more instructions on this in the Dashboard:Viewing Parties issue.
+**_more instructions on this in the Dashboard:Viewing Parties issue._
 
 ---
 
@@ -50,7 +50,7 @@ Once the user registers they should be taken to a dashboard page `'/users/:id'`,
 ### Discover Movies Page
 
 - As an user,
-- When I visit the '/users/:id/discover' path, where :id, is the id of a valid user,
+- When I visit the `/users/:id/discover` path, where `:id`, is the id of a valid user,
 - I should see
   - Button to Discover Top Rated Movies
   - A text field to enter keyword(s) to search by movie title
@@ -58,7 +58,7 @@ Once the user registers they should be taken to a dashboard page `'/users/:id'`,
 - Details When the user clicks on the Top Rated Movies OR the search button, they should be taken to the movies results page (more details of this on the Movies Results Page issue.
 
 The movies will be retrieved by consuming [The MovieDB API](https://developers.themoviedb.org/3/getting-started/introduction)
-
+---
 
 ### Movies Results Page
 
@@ -70,10 +70,11 @@ The movies will be retrieved by consuming [The MovieDB API](https://developers.t
 I should also see a button to return to the Discover Page.
 
 Details: There should only be a maximum of 20 results. The above details should be listed for each movie.
+---
 
 ### Movie Details Page
 
-When I visit a movie's detail page (/users/:user_id/movies/:movie_id where :id is a valid user id,
+When I visit a movie's detail page (`/users/:user_id/movies/:movie_id`) where `:id` is a valid user id,
 I should see
 - Button to create a viewing party
 - Button to return to the Discover Page
@@ -96,7 +97,7 @@ Details: This information should come from 3 different endpoints from [The Movie
 
 ### New Viewing Party Page
 
-- When I visit the new viewing party page (/users/:user_id/movies/:movid_id/viewing-party/new, where :user_id is a valid user's id),
+- When I visit the new viewing party page (`/users/:user_id/movies/:movid_id/viewing-party/new`), where `:user_id` is a valid user's id),
 - I should see the name of the movie title rendered above a form with the following fields:
   - Duration of Party with a default value of movie runtime in minutes; a viewing party should NOT be created if set to a value less than the duration of the movie
   - When: field to select date
