@@ -75,34 +75,35 @@ Details: There should only be a maximum of 20 results. The above details should 
 
 When I visit a movie's detail page (/users/:user_id/movies/:movie_id where :id is a valid user id,
 I should see
+- Button to create a viewing party
+- Button to return to the Discover Page
 
- Button to create a viewing party
- Button to return to the Discover Page
-Details This viewing party button should take the user to the new viewing party page (/users/:user_id/movies/:movie_id/viewing-party/new)
+Details: This viewing party button should take the user to the new viewing party page (`/users/:user_id/movies/:movie_id/viewing-party/new`)
 
 And I should see the following information about the movie:
+- Movie Title
+- Vote Average of the movie
+- Runtime in hours & minutes
+- Genre(s) associated to movie
+- Summary description
+- List the first 10 cast members (characters&actress/actors)
+- Count of total reviews
+- Each review's author and information
 
- Movie Title
- Vote Average of the movie
- Runtime in hours & minutes
- Genre(s) associated to movie
- Summary description
- List the first 10 cast members (characters&actress/actors)
- Count of total reviews
- Each review's author and information
 Details: This information should come from 3 different endpoints from [The Movie DB API](https://developers.themoviedb.org/3/getting-started/introduction)
 
 ---
 
 ### New Viewing Party Page
 
-When I visit the new viewing party page (/users/:user_id/movies/:movid_id/viewing-party/new, where :user_id is a valid user's id),
-I should see the name of the movie title rendered above a form with the following fields:
-- Duration of Party with a default value of movie runtime in minutes; a viewing party should NOT be created if set to a value less than the duration of the movie
-- When: field to select date
-- Start Time: field to select time
-- Checkboxes next to each existing user in the system
-- Button to create a party
+- When I visit the new viewing party page (/users/:user_id/movies/:movid_id/viewing-party/new, where :user_id is a valid user's id),
+- I should see the name of the movie title rendered above a form with the following fields:
+  - Duration of Party with a default value of movie runtime in minutes; a viewing party should NOT be created if set to a value less than the duration of the movie
+  - When: field to select date
+  - Start Time: field to select time
+  - Checkboxes next to each existing user in the system
+  - Button to create a party
+
 Details: When the party is created, the user should be redirected back to the dashboard where the new event is shown. The event should also be listed on any other user's dashboards that were also invited to the party.
 ---
 
