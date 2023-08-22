@@ -21,10 +21,10 @@ Place for relevant documentation for queries from The Movie DB API.
 | Info | Path |
 |------|------|
 | id | `response["id"]` |
-| title | `response["title" |
+| title | `response["title"]` |
 | vote_avg | |
 | genre | |
-| summary | `response["overview"] |
+| summary | `response["overview"]` |
 
 
 
