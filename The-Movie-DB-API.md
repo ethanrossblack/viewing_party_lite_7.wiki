@@ -1,0 +1,1 @@
+Place for relevant documentation for queries from The Movie DB API.
