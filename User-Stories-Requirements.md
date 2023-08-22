@@ -1,4 +1,4 @@
-# User Stories/Requirements
+Here are all of the User Stories/Requirements for this project. You can find the original requirements [here](https://github.com/turingschool-examples/viewing_party_lite/projects/1).
 
 ## Landing Page
 
