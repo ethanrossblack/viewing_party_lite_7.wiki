@@ -14,7 +14,19 @@ Place for relevant documentation for queries from The Movie DB API.
 
 [Movie Details API Documentation](https://developer.themoviedb.org/reference/movie-details)
 
+
+
 ### Example Movie Details Response
+
+| Info | Path |
+|------|------|
+| id | `response["id"]` |
+| title | `response["title" |
+| vote_avg | |
+| genre | |
+| summary | `response["overview"] |
+
+
 
 Using **The Godfather** `id: 238`
 
