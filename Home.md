@@ -1,2 +1,2 @@
 ## Important Links
-- [Viewing Party Home - Mod 3 Site](https://backend.turing.edu/module3/projects/viewing_party_lite/index)
+- <a href="https://backend.turing.edu/module3/projects/viewing_party_lite/index" target="_blank">Viewing Party Project Overview (Mod 3 Site)</a>
