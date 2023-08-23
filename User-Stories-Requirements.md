@@ -150,3 +150,5 @@ I should also see the viewing parties that the user has created with the followi
 - Date and Time of Event
 - That I am the host of the party
 - List of friends invited to the viewing party
+
+![](https://backend.turing.edu/module3/projects/viewing_party_lite/assets/vpl_dashboard.png)
